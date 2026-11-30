@@ -27,7 +27,7 @@ base64 = "0.23.1"
 
 # Pinned exactly: rmcp releases about weekly and the 2026-07-28 surface is still moving. Bump
 # deliberately and re-run this crate's tests. No TLS, no `auth`, no `reqwest*` features.
-rmcp = { version = "=3.10.0", default-features = false, features = ["server", "transport-streamable-http-server"] }
+rmcp = { version = "=3.11.0", default-features = false, features = ["server", "transport-streamable-http-server"] }
 schemars = "1.2.3"
 axum = { version = "0.8.9", default-features = false }
 http = "1.5.0"
@@ -39,7 +39,7 @@ bytes = "1.12.1"
 getrandom = "0.4.3"
 
 [dev-dependencies]
-rmcp = { version = "=3.10.0", default-features = false, features = ["client", "server", "transport-streamable-http-server"] }
+rmcp = { version = "=3.11.0", default-features = false, features = ["client", "server", "transport-streamable-http-server"] }
 tokio = { workspace = true, features = ["test-util", "rt-multi-thread"] }
 tower = { version = "0.5.3", default-features = false, features = ["util"] }
 axum = { version = "0.8.9", default-features = false, features = ["tokio", "http1"] }

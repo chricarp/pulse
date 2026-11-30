@@ -52,7 +52,7 @@ tracing-subscriber = { version = "0.3.20", default-features = false, features = 
 
 [dev-dependencies]
 # An MCP client for the `/mcp` tests (in process, over the stdio proxy).
-rmcp = { version = "=3.10.0", default-features = false, features = ["client"] }
+rmcp = { version = "=3.11.0", default-features = false, features = ["client"] }
 rusqlite.workspace = true
 tempfile.workspace = true
 tokio = { workspace = true, features = ["process", "test-util", "io-util"] }
